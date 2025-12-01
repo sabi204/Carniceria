@@ -1,81 +1,105 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="">
-    <title>Carnicería</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon"> 
+
+    <!-- CONFIGURACIÓN PWA -->
+    <meta name="theme-color" content="#FB314E" /> 
+    <meta name="MobileOptimized" content="width" /> 
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="apple-mobile-web-app-capable" content="yes" /> 
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" /> 
+    <link rel="apple-touch-icon" href="img/fav.png" /> 
+    <link rel="apple-touch-startup-image" href="img/fav.png" /> 
+    <link rel="manifest" href="manifest.json" />
+    <!-- FIN CONFIGURACIÓN PWA -->
+
+    <title>Carnicería Totolapa</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+
 </head>
 <body>
+
+    <!-- HEADER -->
     <header id="main-header">
         <div class="container">
-            <!--Nuestro Menu-->
             <div id="logo"></div>
-            <div>Sabino RA.</div>
-       
-        <div id="menu">
-            <ul>
-                <li>
-                    <a href="#main-header">
-                        Incio
-                    </a>
-                </li>
-                <li>
-                    <a href="#servicios">
-                    Servicios
-                    </a>
-                </li>
-                <li>
-                    <a href="#videos">
-                        Videos
-                    </a>
-                </li>
-                <li>
-                    <a href="#footer">
-                        Contacto
-                    </a>
-                </li>
+            <div class="nombre">Sabino RA.</div>
+
+            <nav id="menu">
+                <ul>
+                    <li><a href="#main-header">Inicio</a></li>
+                    <li><a href="#servicios">Productos</a></li>
+                    <li><a href="#videos">Videos</a></li>
+                    <li><a href="form.html">Formulario</a></li>
+                    <li><a href="#footer">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SLIDER -->
+    <section id="slider">
+        <div class="container">
+            <h2>Los mejores cortes de carne al mejor precio</h2>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios">
+        <div class="container">
+            <h2 class="subheader">Nuestros Productos</h2>
+
+            <div class="servicio">
+                <img src="img/logo.png" alt="Ribeye">
+                <h3>Ribeye</h3>
+                <p>Corte jugoso y tierno, ideal para la parrilla.</p>
+            </div>
+
+            <div class="servicio">
+                <img src="img/slider.png" alt="Costilla de cerdo">
+                <h3>Costilla de Cerdo</h3>
+                <p>Sabor intenso y perfecto para barbacoas.</p>
+            </div>
+
+            <div class="servicio">
+                <img src="img/pechuga.png" alt="Pechuga de pollo">
+                <h3>Pechuga de Pollo</h3>
+                <p>Ligera y saludable, perfecta para tu día a día.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEOS -->
+    <section id="videos">
+        <div class="container">
+            <h2 class="subheader">Videos</h2>
+            <div class="video">
+                <iframe src="https://www.youtube.com/embed/YLzZro2Qq4s" frameborder="0" allowfullscreen></iframe>
+                <p>Aprende a preparar un delicioso ribeye.</p>
+            </div>
+            <div class="video">
+                <iframe src="https://www.youtube.com/embed/3ODP6tPjqAs" frameborder="0" allowfullscreen></iframe>
+                <p>Receta para costillas BBQ irresistibles.</p>
+            </div>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer id="footer">
+        <div class="container">
+            <h2 class="subheader">Contacto</h2>
+            <p>Encuéntranos en nuestras redes sociales:</p>
+            <ul id="redes">
+                <li><a href="#"><img src="img/x.webp" alt="X"></a></li>
+                <li><a href="#"><img src="img/fb.webp" alt="Facebook"></a></li>
+                <li><a href="#"><img src="img/wa.webp" alt="WhatsApp"></a></li>
             </ul>
-        </div><!--Fin menu-->
-    </div><!--Fin container-->
- </header>
-
- <div class="clearflix"></div>
- <div id="slider">
-    <div class="container">
-        <h2>Este es un Slider / Carrusel para mostrar imagenes</h2>
-    </div>
- </div>
- 
- <div id="servicios">
-    <div class="container">
-        <h2 class="subheader">Servicios</h2>
-
-        <div id="servicio">
-            <img src="IMG/ribeye.webp" alt="">
-            <h3>Ribeye</h3>
-            <p>
-                Corte jugoso y tierno ideal para asar a la parrilla.
-            </p>
         </div>
-
-        <div id="servicio">
-            <img src="IMG/CostCerdo.jpeg" alt="">
-            <h3>Costilla de Cerdo</h3>
-            <p>
-                Corte jugoso y tierno ideal para asar a la parrilla.
-            </p>
-        </div>
-
-         <div id="servicio">
-            <img src="IMG/pechuga.webp" alt="">
-            <h3>Pechuga de Pollo</h3>
-            <p>
-                Ligera, saludable y perfecta para platillos diarios.
-            </p>
-        </div>
-    </div><!--Fin del container-->
- </div><!--Fin Servicios-->
-    
+    </footer>
 </body>
 </html>
